@@ -8,4 +8,3 @@ node_modules/
 *.tgz
 coverage/
 .env
-.env
