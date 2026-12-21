@@ -10,7 +10,6 @@ services:
     depends_on:
       app:
         condition: service_healthy
-
   app:
     build: .
     environment:
@@ -23,7 +22,6 @@ services:
     depends_on:
       db:
         condition: service_healthy
-
   db:
     image: postgres:18-alpine
     environment:
@@ -35,6 +33,5 @@ services:
       test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U site -d site"]
       interval: 5s
       retries: 10
-
 volumes:
   pgdata:

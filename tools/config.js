@@ -13,4 +13,5 @@ function loadConfig(env = process.env) {
     dbUrl: env.DB_URL || null,
   };
 }
+    
 module.exports = { loadConfig };
